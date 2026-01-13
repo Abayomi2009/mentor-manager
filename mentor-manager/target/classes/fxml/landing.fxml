@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.image.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.abayomi.mentormanager.controller.LandingController"
+      alignment="CENTER"
+      spacing="20"
+      styleClass="root">
+
+    <!-- CARD CONTAINER -->
+    <GridPane styleClass="card" hgap="20" vgap="10">
+
+        <!-- LEFT COLUMN: Logo + App Name -->
+        <VBox GridPane.columnIndex="0" alignment="CENTER" spacing="12" styleClass="logo-wrap">
+            <!-- Logo Background Rectangle -->
+            <Rectangle width="110" height="110" arcWidth="20" arcHeight="20">
+                <fill>
+                    <LinearGradient startX="0" startY="0" endX="1" endY="1">
+                        <stops>
+                            <Stop offset="0.0" color="#7c5cff"/>
+                            <Stop offset="1.0" color="#00d4ff"/>
+                        </stops>
+                    </LinearGradient>
+                </fill>
+                <opacity>0.12</opacity>
+            </Rectangle>
+
+            <Label text="MentorMates" styleClass="app-name"/>
+            <Label text="Learn. Connect. Level Up." styleClass="slogan"/>
+        </VBox>
+
+
+        <!-- RIGHT COLUMN: Content -->
+        <VBox GridPane.columnIndex="1" spacing="12" styleClass="content">
+
+            <Label text="Welcome to MentorMates" styleClass="title"/>
+            <Label text="A friendly place for mentors, students, and admins to manage sessions, attendance, tasks, and progress — all in one cheerful dashboard." wrapText="true" styleClass="lead"/>
+
+            <!-- Buttons -->
+            <HBox spacing="10" styleClass="actions">
+                <Button text="Mentor Login" styleClass="btn btn-primary" onAction="#mentorLogin"/>
+                <Button text="Student Login" styleClass="btn btn-ghost" onAction="#studentLogin"/>
+                <Button text="Admin Login" styleClass="btn btn-ghost" onAction="#adminLogin"/>
+            </HBox>
+
+            <!-- Mini Cards -->
+            <HBox spacing="10" styleClass="cards">
+                <VBox styleClass="mini-card" alignment="CENTER">
+                    <Label text="Mentors"/>
+                    <Label text="Create sessions &amp; give feedback" styleClass="mini-text"/>
+                </VBox>
+                <VBox styleClass="mini-card" alignment="CENTER">
+                    <Label text="Students"/>
+                    <Label text="Track attendance &amp; tasks" styleClass="mini-text"/>
+                </VBox>
+                <VBox styleClass="mini-card" alignment="CENTER">
+                    <Label text="Admins"/>
+                    <Label text="Manage users &amp; reports" styleClass="mini-text"/>
+                </VBox>
+            </HBox>
+
+        </VBox>
+
+    </GridPane>
+
+</VBox>
